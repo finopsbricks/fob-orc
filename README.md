@@ -1,5 +1,11 @@
 # fob-orc
 
+> **Deprecated.** The FinOpsBricks Orchestrator (orchestrator.finopsbricks.com) was shut down on
+> 2026-12-16, so fob-orc no longer works: every command exits with an error. Its work moved to the
+> Assembly Line Orchestrator (orchestrator.assemblyline.sh). Use its CLI and client,
+> [`@assemblyline/al-orc`](https://www.npmjs.com/package/@assemblyline/al-orc):
+> `npm install -g @assemblyline/al-orc`. The rest of this README describes fob-orc as it was.
+
 The command line and JavaScript client for the [FinOpsBricks Orchestrator](https://orchestrator.finopsbricks.com):
 pull and push station and line definitions, run stations, and follow work records, tags and
 documents. Import the same client in a worker.

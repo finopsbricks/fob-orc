@@ -7,6 +7,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Deprecated
+- fob-orc is deprecated. The FinOpsBricks Orchestrator (orchestrator.finopsbricks.com) was shut down on 2026-12-16. Every CLI command now exits `1` with an error that names the replacement, `@assemblyline/al-orc`; `--help` and `--version` still work. The client's `DEFAULT_API_URL` is marked `@deprecated`.
+
 ## [0.2.0] - 2026-09-05
 
 ### Added

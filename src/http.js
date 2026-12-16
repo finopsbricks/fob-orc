@@ -41,7 +41,10 @@ export class ApiError extends Error {
   }
 }
 
-/** Origin the client talks to when the caller doesn't supply `api_url`. */
+/**
+ * Origin the client talks to when the caller doesn't supply `api_url`.
+ * @deprecated This host was shut down on 2026-12-16. Use `@assemblyline/al-orc`.
+ */
 export const DEFAULT_API_URL = 'https://orchestrator.finopsbricks.com';
 
 /**
