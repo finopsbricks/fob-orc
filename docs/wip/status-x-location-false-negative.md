@@ -2,7 +2,7 @@
 
 ## Status: BUG — found 2026-11-11 while testing the fob CLIs on Windows. Also reproduces on the Mac, so it is **not** platform-specific. Not started.
 ## Priority: P3: `fob-orc status` wrongly says Not connected for API-client profiles; every other command works
-## Bet: first-class-cli
+## Project: cli
 
 ```
 $ fob-orc status
